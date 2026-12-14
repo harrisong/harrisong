@@ -27,4 +27,4 @@ python3 -m unittest discover -s tests -v
 python3 scripts/generate_stats.py --username harrisong
 ```
 
-An optional `GH_TOKEN` environment variable increases the REST API rate limit. It is never included in generated assets. The palette and SVG layout live in `scripts/generate_stats.py`; the introduction and selected projects are edited directly in `README.md`.
+An optional `GH_TOKEN` environment variable increases the REST API rate limit. It is never included in generated assets. The palette and SVG layout live in `scripts/generate_stats.py`; the introduction, latest highlights, and selected projects are edited directly in `README.md`.
