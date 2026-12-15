@@ -8,14 +8,15 @@ I’m a software engineer focused on **distributed systems, backend architecture
 
 ## Latest highlights
 
-*December 2026 — local-first apps and playable browser experiments.*
+*Updated December 15, 2026 — local-first apps, reliability labs, and playable browser experiments.*
 
 | Project | What’s new | Try it |
 | :--- | :--- | :--- |
-| **[PeerPhotos](https://github.com/harrisong/peer-photos)** | Encrypted, local-first photo and video sharing across iOS, Android, and web. **0.6.0** adds offline Wi-Fi WebRTC, video originals, and automatic foreground sync. **Swift · Kotlin · TypeScript** | [Web app](https://harrisong.github.io/peer-photos/) · [Android builds](https://github.com/harrisong/peer-photos/releases) |
-| **[OpenTax](https://github.com/harrisong/open-tax)** | Browser-only 2025 federal tax workspace with RSU/ESPP cost-basis reconciliation, encrypted backups, and offline IRS draft PDFs. Filing is simulated. **TypeScript · React** | [Open app](https://harrisong.github.io/open-tax/) |
-| **[Cog in a Corp](https://github.com/harrisong/cog-in-a-corp)** | Playable 3D workplace satire with office and WFH environments, hybrid schedules, and persistent career and work-life systems. **TypeScript · Three.js** | [Play](https://harrisong.github.io/cog-in-a-corp/) |
-| **[Crary Bear: After Dark](https://github.com/harrisong/crary-bear)** | Local co-op street brawler with seven fighters, five maps, GPU-skinned characters, and a testable combat simulation. **JavaScript · Three.js** | [Play](https://harrisong.github.io/crary-bear/) |
+| <img src="https://raw.githubusercontent.com/harrisong/peer-photos/main/assets/peerphotos-icon.svg" width="48" height="48" alt=""><br>**[PeerPhotos](https://github.com/harrisong/peer-photos)** | Encrypted, local-first photo and video sharing across iOS, Android, and web. **0.9.0** adds on-device People groups, naming, and face search, building on Trystero discovery, GPS maps, and automatic foreground sync. **Swift · Kotlin · TypeScript** | [Web app](https://harrisong.github.io/peer-photos/) · [Android builds](https://github.com/harrisong/peer-photos/releases) · [What’s new](https://github.com/harrisong/peer-photos/blob/main/CHANGELOG.md) |
+| <img src="assets/project-icons/incident-graph.svg" width="48" height="48" alt=""><br>**[Incident Graph](https://github.com/harrisong/incident-graph)** | Evidence-grounded incident investigations with real PostgreSQL replication and restore experiments. New **browser-only PostgreSQL/WASM lab** explores 12 fault families with SQL, evidence scoring, and verified recovery; replication delivery is locally modeled. **Python · Java · PostgreSQL · WebAssembly** | [Run the lab](https://harrisong.github.io/incident-graph/lab/) · [Results](https://harrisong.github.io/incident-graph/) |
+| <img src="https://raw.githubusercontent.com/harrisong/open-tax/main/public/icon.svg" width="48" height="48" alt=""><br>**[OpenTax](https://github.com/harrisong/open-tax)** | Browser-only 2025 federal tax workspace with RSU/ESPP cost-basis reconciliation, encrypted backups, and offline IRS draft PDFs. Filing is simulated. **TypeScript · React** | [Open app](https://harrisong.github.io/open-tax/) |
+| <img src="assets/project-icons/cog-in-a-corp.svg" width="48" height="48" alt=""><br>**[Cog in a Corp](https://github.com/harrisong/cog-in-a-corp)** | Playable 3D workplace satire with office and WFH environments, hybrid schedules, and persistent career and work-life systems. **TypeScript · Three.js** | [Play](https://harrisong.github.io/cog-in-a-corp/) |
+| <img src="https://raw.githubusercontent.com/harrisong/personal-page/master/assets/project-icons/crary-bear.svg" width="48" height="48" alt=""><br>**[Crary Bear: After Dark](https://github.com/harrisong/crary-bear)** | Local co-op street brawler with seven fighters, five maps, and **28 character-specific secret techniques**. Directional combos, guards, counters, and team shields work with keyboard, controller, and touch. **JavaScript · Three.js** | [Play](https://harrisong.github.io/crary-bear/) |
 
 ## GitHub at a glance
 
@@ -39,9 +40,8 @@ I’m a software engineer focused on **distributed systems, backend architecture
 
 | Project | What I’m exploring |
 | :--- | :--- |
-| **[Incident Graph](https://github.com/harrisong/incident-graph)** | A benchmark for AI investigations: **12 reproducible fault and control scenarios**, evidence scoring, and independently replayed recovery. [Explore the benchmark and recorded baselines.](https://harrisong.github.io/incident-graph/) **Python · Java · OpenTelemetry** |
-| **[Nurse Handover](https://github.com/harrisong/handover-platform)** | Structured clinical handovers with versioned forms and a multi-tenant backend. **TypeScript · React · FHIR · Google Cloud** |
-| **[StepMania Browser](https://github.com/harrisong/stepmania-browser)** | Porting the StepMania engine to the browser, including audio, input, and a single-threaded game loop. [Play in your browser.](https://harrisong.github.io/stepmania-browser/) **C++ · WebAssembly · WebGL** |
+| <img src="assets/project-icons/handover-platform.svg" width="48" height="48" alt=""><br>**[Nurse Handover](https://github.com/harrisong/handover-platform)** | Structured clinical handovers with versioned forms and a multi-tenant backend. **TypeScript · React · FHIR · Google Cloud** |
+| <img src="assets/project-icons/stepmania-browser.svg" width="48" height="48" alt=""><br>**[StepMania Browser](https://github.com/harrisong/stepmania-browser)** | Porting the StepMania engine to the browser, including audio, input, and a single-threaded game loop. [Play in your browser.](https://harrisong.github.io/stepmania-browser/) **C++ · WebAssembly · WebGL** |
 
 You’ll also find browser games, developer tools, and small experiments in my **[repositories](https://github.com/harrisong?tab=repositories)**.
 

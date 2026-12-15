@@ -28,3 +28,14 @@ python3 scripts/generate_stats.py --username harrisong
 ```
 
 An optional `GH_TOKEN` environment variable increases the REST API rate limit. It is never included in generated assets. The palette and SVG layout live in `scripts/generate_stats.py`; the introduction, latest highlights, and selected projects are edited directly in `README.md`.
+
+## Project icons
+
+Every featured project has a 48-pixel icon next to its linked name. The images use empty alt text because the adjacent project name provides the accessible label.
+
+- **PeerPhotos:** references the [official SVG master](https://github.com/harrisong/peer-photos/blob/main/assets/peerphotos-icon.svg) directly from the project's default branch, so future logo updates appear here too. The current mark uses layered photo cards, an indigo sky, and a mint sun; the artwork is Apache-2.0 licensed upstream.
+- **OpenTax:** references its [app icon](https://github.com/harrisong/open-tax/blob/main/public/icon.svg) directly from the project's default branch; upstream artwork is distributed with the AGPL-3.0-only project.
+- **Crary Bear:** references the existing [portfolio illustration](https://github.com/harrisong/personal-page/blob/master/assets/project-icons/crary-bear.svg).
+- **Incident Graph, Cog in a Corp, Nurse Handover, and StepMania Browser:** use original, self-contained SVG project illustrations in [`assets/project-icons/`](../assets/project-icons/). Their fixed palettes and backgrounds work in both GitHub themes. These are profile illustrations rather than upstream app logos.
+
+Project icons and highlights are maintained separately from the daily chart generator. Update the highlight date when refreshing the project summaries; verify features against the linked repositories and check the live demo links.
