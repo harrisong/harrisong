@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Video playback with a streaming progress bar</title>
+  <rect width="128" height="128" rx="30" fill="#183B3A"/>
+  <rect x="18" y="25" width="92" height="71" rx="12" fill="#D6E5CF"/>
+  <path d="M54 40v34l27-17z" fill="#183B3A"/>
+  <path d="M31 84h66" stroke="#9BC6AB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M31 84h29" stroke="#183B3A" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="60" cy="84" r="6" fill="#EAB774"/>
+</svg>

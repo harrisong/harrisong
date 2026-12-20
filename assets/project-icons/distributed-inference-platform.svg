@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Gateway routing requests to two inference workers</title>
+  <rect width="128" height="128" rx="30" fill="#183B3A"/>
+  <path d="M43 64h19V38h23m-23 26v26h23" fill="none" stroke="#9BC6AB" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="16" y="47" width="34" height="34" rx="9" fill="#EAB774"/>
+  <rect x="81" y="23" width="31" height="30" rx="7" fill="#D6E5CF"/>
+  <rect x="81" y="75" width="31" height="30" rx="7" fill="#D6E5CF"/>
+</svg>
